@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 20% 10%;
+    --foreground: 0 0% 100%;
+
+    --card: 220 18% 15%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 220 18% 18%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 210 100% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 22%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 25%;
+    --muted-foreground: 0 0% 75%;
+
+    --accent: 280 80% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 28%;
+    --input: 220 18% 20%;
+    --ring: 210 100% 55%;
+
+    --radius: 0.75rem;
+
+    /* Element Category Colors - Solid, highly visible colors */
+    --metalloids: 180 85% 30%; /* Darker Teal for contrast */
+    --nonmetals: 145 90% 45%; /* Bright Green */
+    --halogens: 271 70% 55%; /* Purple */
+    --noble-gases: 210 85% 58%; /* Blue */
+    --alkali-metals: 348 80% 50%; /* Red */
+    --alkaline-earth-metals: 15 85% 65%; /* Coral */
+    --lanthanoids: 180 60% 70%; /* Light Cyan */
+    --transition-metals: 180 95% 45%; /* Cyan */
+    --post-transition-metals: 240 60% 80%; /* Light Purple */
+    --actinoids: 322 65% 52%; /* Pink */
+
+    --sidebar-background: 220 18% 15%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 210 100% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 15% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 20% 28%;
+    --sidebar-ring: 210 100% 55%;
+  }
+
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
